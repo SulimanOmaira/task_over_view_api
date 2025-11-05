@@ -5,6 +5,7 @@
       "author": "Mike Chen",
       "title": "The Future of Web Development",
       "body": "Web development is evolving rapidly with new frameworks and tools emerging every day. Staying up to date is crucial for modern developers.",
+      "numOfComm": 2, 
       "date": "2025-10-13T18:45:00Z",
       "avatarUrl": "https://i.pravatar.cc/150?img=5"
     },
@@ -13,6 +14,7 @@
       "author": "Emily Davis",
       "title": "Best Practices for API Design",
       "body": "Designing RESTful APIs requires careful consideration of endpoints, HTTP methods, and error handling to create scalable systems.",
+      "numOfComm": 0,
       "date": "2025-10-12T09:30:00Z",
       "avatarUrl": "https://i.pravatar.cc/150?img=15"
     },
@@ -21,6 +23,7 @@
       "author": "Sarah Johnson",
       "title": "TypeScript Tips and Tricks",
       "body": "TypeScript adds type safety to JavaScript, helping you catch errors early and write more maintainable code.",
+      "numOfComm": 0, 
       "date": "2025-10-12T07:10:00Z",
       "avatarUrl": "https://i.pravatar.cc/150?img=32"
     }
